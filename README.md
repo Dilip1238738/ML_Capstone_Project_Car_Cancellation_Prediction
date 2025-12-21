@@ -1,8 +1,8 @@
-# Car_Cancellation_Prediction
+# Machine Learning Project
 
 Title
 
-	Predictive Analytics for Ride-Booking Cancellations
+	Car_Cancellation_Prediction
 
 Description
 
